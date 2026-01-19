@@ -1,0 +1,35 @@
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+experiment:
+  drugs:
+    - Erlotinib
+    - Trametinib
+    - Olaparib
+    - Paclitaxel
+  task: "classification"  # or "regression"
+  binarization: "median"  # or "quartile"
+  cv_folds: 5
+  random_state: 42
+
+models:
+  tabpfn:
+    n_ensemble: 32
+    device: "cpu"
+  xgboost:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+  lightgbm:
+    n_estimators: 100
+    max_depth: 6
+    learning_rate: 0.1
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+
+output:
+  results_dir: "results"
+  save_predictions: true
+  generate_plots: true
