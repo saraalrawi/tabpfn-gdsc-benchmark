@@ -2,6 +2,8 @@
 
 Benchmarking TabPFN (Tabular Prior-Data Fitted Network) against traditional machine learning methods for predicting cancer drug response using the GDSC2 (Genomics of Drug Sensitivity in Cancer) dataset.
 
+First attempt to co-auther with Claude Code.
+
 ## Purpose
 
 Predicting how cancer cells respond to therapeutic drugs is a critical challenge in precision oncology. Accurate drug response prediction enables clinicians to select effective treatments for individual patients while avoiding ineffective therapies and their side effects.
@@ -178,22 +180,6 @@ If TabPFN underperforms on your drug response prediction tasks, consider the fol
 - **Calibration**: Apply Platt scaling or isotonic regression to improve probability calibration
 - **Confidence filtering**: Use TabPFN's uncertainty estimates to filter low-confidence predictions
 - **Domain adaptation**: consider domain adaptation techniques
-
-## Citation
-
-If you use this benchmark in your research, please cite:
-
-```bibtex
-@software{tabpfn_gdsc_benchmark,
-  title = {TabPFN GDSC Benchmark},
-  year = {2024},
-  url = {https://github.com/yourusername/tabpfn-gdsc-benchmark}
-}
-```
-
-## License
-
-MIT License - see LICENSE file for details.
 
 ## References
 
